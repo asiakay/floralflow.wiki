@@ -15,7 +15,7 @@
 
 ## Architecture
 - [Overview of the FloralFlow architecture](https://github.com/asiakay/floralflow/wiki/Overview-of-the-FloralFlow-architecture)
-- Explanation of the main components (client, server, database)
+- [Explanation of the main components (client, server, database)](https://github.com/asiakay/floralflow/wiki/Explanation-of-the-main-components-(client,-server,-database))
 - Communication between components
 - Deployment options
 
