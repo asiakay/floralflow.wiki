@@ -1,1 +1,60 @@
-Welcome to the floralflow wiki!
+# Welcome to the FloralFlow Wiki!
+
+## Introduction
+- Overview of FloralFlow
+- Benefits of using FloralFlow
+- Supported platforms and technologies
+- Links to installation and setup instructions
+
+## Getting Started
+- Installation instructions
+- Creating a new project
+- Setting up the development environment
+- Overview of project structure
+- Running the application
+
+## Architecture
+- Overview of the FloralFlow architecture
+- Explanation of the main components (client, server, database)
+- Communication between components
+- Deployment options
+
+## User Interface
+- Overview of the UI
+- Available components and features
+- Customization options
+- Handling user input and events
+
+## Backend
+- Overview of the backend
+- APIs and services
+- Data storage and retrieval
+- Authentication and authorization
+- Integration with third-party services
+
+## Testing
+- Overview of testing in FloralFlow
+- Types of tests (unit, integration, end-to-end)
+- Setting up a test environment
+- Writing and running tests
+
+## Troubleshooting
+- Common issues and solutions
+- Debugging techniques
+- Error messages and how to interpret them
+
+## Contributing
+- Guidelines for contributing to FloralFlow
+- How to submit bug reports and feature requests
+- How to submit code changes
+- Code review process
+
+## Resources
+- Links to documentation, tutorials, and other helpful resources
+- Community forums and support channels
+- List of third-party libraries and tools compatible with FloralFlow
+
+## Conclusion
+- Summary of key points
+- Future development plans
+- Contact information for project maintainers.
