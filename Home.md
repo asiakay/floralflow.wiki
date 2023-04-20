@@ -20,6 +20,7 @@
 - Deployment options
 
 ## User Interface
+- Accessibility considerations
 - Overview of the UI
 - Available components and features
 - Customization options
