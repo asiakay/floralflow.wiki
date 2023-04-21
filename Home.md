@@ -17,8 +17,9 @@
    - As a single-page app when configuring Firebase Hosting
    - Set up automatic builds and deploys with GitHub
    - Create a service account with Firebase Hosting admin permissions
-   - Upload the service account JSON to GitHub as a secret named FIREBASE_SERVICE_ACCOUNT_FLORALFLOW
+   - Upload the service account JSON to GitHub as a secret named `FIREBASE_SERVICE_ACCOUNT_FLORALFLOW`
    - Use the Firebase CLI in your GitHub Actions workflow to deploy your application automatically
+   - Choose whether to set up a build script to run before each deployment
 
 ## Architecture
 - [Overview of the FloralFlow architecture](https://github.com/asiakay/floralflow/wiki/Overview-of-the-FloralFlow-architecture)
