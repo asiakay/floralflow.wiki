@@ -13,8 +13,12 @@
 - Overview of project structure
 - Running the application
 - Configuring hosting for a Next.js application with Firebase (if applicable)
-   - The FloralFlow application currently uses client-side routing as a single-page app. The configuration is set for  Firebase Hosting for ease of sharing environmental variables and includes automatic builds and deploys with GitHub
-
+   - Using client-side routing
+   - As a single-page app when configuring Firebase Hosting
+   - Set up automatic builds and deploys with GitHub
+   - Create a service account with Firebase Hosting admin permissions
+   - Upload the service account JSON to GitHub as a secret named FIREBASE_SERVICE_ACCOUNT_FLORALFLOW
+   - Use the Firebase CLI in your GitHub Actions workflow to deploy your application automatically
 
 ## Architecture
 - [Overview of the FloralFlow architecture](https://github.com/asiakay/floralflow/wiki/Overview-of-the-FloralFlow-architecture)
