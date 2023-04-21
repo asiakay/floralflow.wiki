@@ -12,6 +12,8 @@
 - Setting up the development environment
 - Overview of project structure
 - Running the application
+- Configuring hosting for a Next.js application with Firebase (if applicable)
+-- The FloralFlow application currently uses client-side routing, you should choose to treat the application as a single-page app when configuring Firebase Hosting.
 
 ## Architecture
 - [Overview of the FloralFlow architecture](https://github.com/asiakay/floralflow/wiki/Overview-of-the-FloralFlow-architecture)
