@@ -23,7 +23,9 @@
       - If so, use the script "npm ci && npm run build" to ensure that your application is built and optimized before each deployment
       - [¡IMPORTANT] visit the URL provided to revoke authorization for the Firebase CLI GitHub OAuth App. This ensures that the Firebase CLI no longer has access to your GitHub account.
 
-
+- [x] Vercel Deployment COMPLETE 
+ - [analytics config](https://vercel.com/docs/concepts/analytics/quickstart)
+- [] Firebase - IN PROGRESS
 
 ## Architecture
 - [Overview of the FloralFlow architecture](https://github.com/asiakay/floralflow/wiki/Overview-of-the-FloralFlow-architecture)
